@@ -4,13 +4,21 @@ public class Main {
 
 	public static void main(String[] args) {
 		
-		Wizard w = new Wizard();
-		Character c = w;
 		Matango m = new Matango();
-		c.name = "アサカ";
-		c.attack(m);
-		w.fireball(m);
+		Character c = new Wizard();
+		if (c instanceof Wizard) {
+			Wizard w = (Wizard) c;
+			w.name = "アサカ";
+			w.attack(m);
+			w.fireball(m);
+		}
 
+		/*
+		Hero h = (Hero) c;
+		h.name = "アサカ";
+		h.attack(m);
+		// h.fireball(m);
+		*/
 	}
 
 }

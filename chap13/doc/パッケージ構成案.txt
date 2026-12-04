@@ -1,0 +1,18 @@
+rpgworld プロジェクト
+
+  mainパッケージ
+    Mainクラス
+  
+  rpg.charactersパッケージ
+    Characters抽象クラス
+    Heroクラス
+    Wizardクラス
+    Swordクラス
+    Wandクラス
+  
+  rpg.monstersパッケージ
+    Monster抽象クラス
+    Matangoクラス
+    Goblinクラス
+    Slimeクラス
+    
