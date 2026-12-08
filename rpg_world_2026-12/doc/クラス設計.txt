@@ -1,0 +1,87 @@
+以下の内容で 各クラスを定義してください。
+
+mainパッケージ
+  Main.java
+charactersパッケージ
+  Hero.java ....
+monstersパッケージ
+  Monster.java ...
+  
+
+Characterクラス(抽象クラス)
+  フィールド
+    - name: String
+    - hp: int
+  コンストラクタ
+    引数: name:String, hp:int
+  メソッド
+    + attack(Monster): void
+    + run(): void
+    フィールドのゲッター・セッター
+
+Heroクラス(Characterを継承)
+  フィールド
+    - sword: Sword
+  コンストラクタ
+    引数: name:String, hp:int
+  メソッド
+    + attack(Moster): void
+    フィールドのゲッター・セッター
+
+Wizardクラス(Characterを継承)
+  フィールド
+    - mp: int
+  コンストラクタ
+    引数: name:String, hp:int, mp:int
+  メソッド
+    - fireball(Monster): void
+    フィールドのゲッター・セッター
+
+Swordクラス
+  フィールド
+    - name: String
+    - damage: int
+  コンストラクタ
+    引数: name:String, damage:int
+  メソッド
+    フィールドのゲッター・セッター
+
+Wandクラス
+  フィールド
+    -name: String
+    -damage: int
+  コンストラクタ
+    引数: name:String, damage:int
+  メソッド
+    フィールドのゲッター・セッター
+
+Monsterクラス(抽象クラス)
+  フィールド
+    -name: String
+    -hp: int
+  コンストラクタ
+    引数: name:String, hp:int
+  メソッド
+    + run(): void
+    + attack(Character): void  <-- 抽象メソッド
+    フィールドのゲッター・セッター
+    
+Matangoクラス(Monsterを継承)
+  フィールド
+    - suffix: char
+  コンストラクタ
+    引数: name:String, hp:int, suffix:char
+  メソッド
+    + attack(Character): void
+    フィールドのゲッター・セッター
+    
+Goblinクラス(Monsterを継承)
+  フィールド -- なし
+  コンストラクタ
+    引数: name:String, hp:int
+  メソッド
+    + attack(Character): void
+    
+
+
+;; 修正時刻: Mon 2026/12/07 09:57:18

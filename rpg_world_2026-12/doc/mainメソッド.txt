@@ -1,0 +1,40 @@
+main()メソッドの内容です。
+
+Matango matango = new Matango("マタンゴ", 50, 'A');
+Goblin goblin = new Goblin("ゴブリン", 80);
+Hero hero = new Hero("ミナト", 100);
+Wizard wizard = new Wizard("アサカ", 100, 50);
+
+Sword sword = new Sword("炎の剣", 10);
+hero.setSword(sword);
+Wand wand = new Wand("魔法の杖", 10);
+wizard.setWand(wand);
+
+hero.attack(matango);
+wizard.attack(goblin);
+matango.attack(hero);
+goblin.attack(wizard);
+matango.run();
+goblin.run();
+hero.run();
+wizard.run();
+
+
+
+main()メソッドを動作すると、以下のように表示されます。
+
+ミナトは炎の剣で攻撃した
+マタンゴに10のダメージを与えた
+アサカは、火の玉を放った！
+ゴブリンに10のダメージを与えた
+魔力を10ポイント消費した
+マタンゴAの毒攻撃
+ミナトに5ポイントのダメージを与えた
+ゴブリンは斧を振り上げて攻撃した
+アサカに5ポイントのダメージを与えた
+マタンゴは逃げ出した
+ゴブリンは逃げ出した
+ミナトは逃げ出した
+アサカは逃げ出した
+
+;; 修正時刻: Mon 2026/12/07 09:57:18
